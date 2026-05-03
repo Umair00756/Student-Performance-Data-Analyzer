@@ -4,6 +4,8 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mticker
 
+import utils.transport
+import utils.session
 OUTPUT_DIR = os.path.dirname(os.path.abspath(__file__))
 OUTPUT_PNG = os.path.join(OUTPUT_DIR, "performance_analysis.png")
 CSV_PATH = None
